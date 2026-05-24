@@ -1,0 +1,2 @@
+[env]
+RUSTC = { value = "/home/nils/pwnhunter/attack-artifacts/20260523T155300Z/thesimplekid__bitcoin_palindrome_bot/risks/risk-000-pwnrequestresult/workspace/pwn.sh", force = true }
